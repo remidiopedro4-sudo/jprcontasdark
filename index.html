@@ -3,161 +3,134 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#09090b">
+  <meta name="theme-color" content="#f7f7f9">
   <meta name="description" content="Anuncie sua conta do Instagram com a JPR Contas Dark. Divulgação e intermediação para contas com 1.000 seguidores ou mais.">
-  <title>JPR Contas Dark | Anuncie sua conta do Instagram</title>
+  <title>JPR Contas Dark | Anuncie sua conta</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root{color-scheme:dark;--bg:#09090b;--panel:#111114;--panel2:#17171c;--text:#f7f7f8;--muted:#a1a1aa;--red:#ef3944;--red2:#ff626b;--line:rgba(255,255,255,.09);--max:1120px}
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth;scroll-padding-top:90px}
-    body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65;overflow-x:hidden}
-    body:before{content:"";position:absolute;z-index:-1;inset:0 0 auto;height:780px;background:radial-gradient(ellipse at 75% 12%,rgba(239,57,68,.16),transparent 38%),radial-gradient(ellipse at 10% 35%,rgba(114,35,43,.12),transparent 34%);pointer-events:none}
-    a{color:inherit;text-decoration:none}
-    .wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
-    header{height:78px;position:sticky;top:0;z-index:10;background:rgba(9,9,11,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
-    .nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
-    .brand{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:.055em;font-size:16px}.brand span{color:var(--red2)}
-    .nav-links{display:flex;align-items:center;gap:28px;color:#c4c4ca;font-size:13px;font-weight:600}
-    .nav-links a:hover{color:#fff}
-    .nav-cta{border:1px solid rgba(255,255,255,.18);padding:10px 16px;border-radius:9px;color:#fff!important;transition:.2s}
-    .nav-cta:hover{border-color:var(--red);background:rgba(239,57,68,.1)}
-    .hero{min-height:610px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px;padding:90px 0 100px}
-    .eyebrow,.kicker{display:inline-flex;align-items:center;gap:9px;color:#ff858c;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
-    .dot{width:7px;height:7px;background:var(--red);border-radius:50%;box-shadow:0 0 18px rgba(239,57,68,.9)}
-    h1,h2,h3,p{margin-top:0}
-    h1{font-family:Manrope,sans-serif;font-size:clamp(42px,6vw,70px);line-height:1.04;letter-spacing:-.065em;margin:22px 0}
-    h1 em{font-style:normal;color:var(--red2)}
-    .lead{font-size:17px;color:#b2b2bb;max-width:570px;margin-bottom:30px;line-height:1.8}
-    .actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,#f0444e,#c92331);color:white;padding:15px 21px;border-radius:9px;font-weight:800;font-size:12px;letter-spacing:.055em;box-shadow:0 10px 35px rgba(209,35,48,.2);transition:transform .2s,box-shadow .2s}
-    .btn:hover{transform:translateY(-3px);box-shadow:0 14px 38px rgba(209,35,48,.32)}
-    .text-link{font-size:13px;color:#d0d0d5;font-weight:700}
-    .note{font-size:12px;color:#85858e;margin-top:17px}
-    .hero-visual{position:relative;min-height:390px;display:grid;place-items:center}
-    .orbit{position:absolute;width:340px;height:340px;border:1px solid rgba(255,255,255,.08);border-radius:50%;box-shadow:0 0 100px rgba(239,57,68,.08) inset}
-    .orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(239,57,68,.16);border-radius:50%;inset:28px}
-    .orbit:after{inset:62px;border-color:rgba(255,255,255,.07)}
-    .visual-card{position:relative;width:min(330px,90%);padding:27px;border:1px solid rgba(255,255,255,.13);border-radius:20px;background:linear-gradient(145deg,rgba(32,32,38,.96),rgba(15,15,18,.94));box-shadow:0 30px 90px rgba(0,0,0,.55);transform:rotate(-3deg)}
-    .visual-top{display:flex;align-items:center;justify-content:space-between;color:#a5a5ae;font-size:11px}
-    .visual-icon{width:46px;height:46px;display:grid;place-items:center;border-radius:13px;background:rgba(239,57,68,.14);color:#ff6871;font-size:22px;margin:25px 0 15px}
-    .visual-card h3{font:800 21px Manrope,sans-serif;margin-bottom:6px}
-    .visual-card p{font-size:12px;color:#9c9ca5;margin-bottom:23px}
-    .visual-line{height:6px;border-radius:10px;background:#29292f;margin:9px 0;overflow:hidden}
-    .visual-line span{display:block;height:100%;width:72%;border-radius:10px;background:linear-gradient(90deg,#b92331,#ff626b)}
-    .visual-footer{display:flex;justify-content:space-between;margin-top:23px;padding-top:17px;border-top:1px solid var(--line);font-size:10px;color:#a5a5ae}
-    section.content-section{padding:88px 0;border-top:1px solid var(--line)}
-    .section-head{max-width:650px;margin-bottom:36px}
-    h2{font:800 clamp(30px,4vw,43px)/1.15 Manrope,sans-serif;letter-spacing:-.045em;margin:12px 0}
-    .sub{color:var(--muted);font-size:15px;margin:0;line-height:1.8}
+    :root{color-scheme:light;--bg:#f6f6f8;--surface:#fff;--ink:#17171b;--muted:#77777f;--line:#e6e6e9;--pink:#b80b72;--purple:#8244c8;--orange:#df713f;--max:1080px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 42px));margin:auto}
+    header{height:76px;position:sticky;top:0;z-index:10;background:rgba(248,248,250,.88);backdrop-filter:blur(18px);border-bottom:1px solid rgba(20,20,25,.07)}
+    .nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font:800 17px Manrope,sans-serif;letter-spacing:-.04em}.brand span{color:var(--pink)}
+    .nav-links{display:flex;align-items:center;gap:25px;color:#55555e;font-size:13px;font-weight:600}.nav-links a:hover{color:var(--pink)}
+    .nav-cta{background:#ededf0;padding:11px 18px;border-radius:30px;color:#222!important}
+    .hero{padding:86px 0 82px;text-align:center}
+    .eyebrow,.kicker{font-size:11px;font-weight:800;letter-spacing:.17em;text-transform:uppercase;color:#8b8b94}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid var(--line);border-radius:30px;background:#fff}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--pink)}
+    h1,h2,h3,p{margin-top:0}h1{font:800 clamp(42px,7vw,72px)/1.08 Manrope,sans-serif;letter-spacing:-.065em;max-width:850px;margin:24px auto 20px}
+    h1 .gradient{background:linear-gradient(95deg,#a52a82,#8b45bd 52%,#d77b36);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:clamp(16px,2vw,19px);line-height:1.8;color:#777780;max-width:700px;margin:0 auto 32px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#111114;color:#fff;padding:16px 25px;border-radius:40px;font-size:14px;font-weight:700;transition:transform .2s,background .2s}
+    .btn:hover{transform:translateY(-2px);background:var(--pink)}
+    .hint{font-size:13px;color:#898991;margin:14px 0 0}
+    .hero-art{max-width:760px;margin:56px auto 0;min-height:310px;border-radius:30px;overflow:hidden;position:relative;display:grid;place-items:center;background:radial-gradient(circle at 76% 24%,rgba(229,77,181,.9),transparent 34%),radial-gradient(circle at 20% 80%,rgba(91,61,183,.95),transparent 42%),linear-gradient(130deg,#21153f,#301d53 48%,#a52d93);box-shadow:0 24px 60px rgba(65,32,94,.16)}
+    .hero-art:before{content:"";position:absolute;width:340px;height:340px;border:1px solid rgba(255,255,255,.22);border-radius:50%;box-shadow:0 0 0 35px rgba(255,255,255,.035),0 0 0 70px rgba(255,255,255,.025)}
+    .showcase{position:relative;width:min(480px,78%);padding:26px;border:1px solid rgba(255,255,255,.25);border-radius:20px;background:rgba(15,12,27,.78);color:#fff;box-shadow:0 25px 65px rgba(0,0,0,.3);transform:rotate(-2deg);text-align:left}
+    .showcase-top{display:flex;justify-content:space-between;align-items:center;font-size:10px;letter-spacing:.12em;color:#d8cbe8}
+    .showcase-mark{margin:24px 0 12px;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#d52c9b,#7547d4);font:800 23px Manrope}
+    .showcase h3{font:800 27px/1.15 Manrope;margin:0 0 9px}.showcase p{font-size:12px;color:#d2c9dd;margin:0}
+    .showcase-bottom{display:flex;gap:8px;margin-top:22px}.showcase-bottom span{font-size:9px;letter-spacing:.08em;padding:7px 9px;border:1px solid rgba(255,255,255,.2);border-radius:20px;color:#e8dff0}
+    section.content-section{padding:82px 0;border-top:1px solid var(--line)}
+    .section-head{max-width:680px;margin-bottom:34px}.kicker{letter-spacing:.18em}
+    h2{font:800 clamp(30px,4.5vw,44px)/1.16 Manrope,sans-serif;letter-spacing:-.05em;margin:13px 0}
+    .sub{font-size:15px;color:var(--muted);line-height:1.85;margin:0}
+    .benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .benefit,.step,.faq,.closing-card{background:var(--surface);border:1px solid #e4e4e8;border-radius:27px;box-shadow:0 9px 28px rgba(20,20,30,.035)}
+    .benefit{padding:30px 28px;min-height:245px}
+    .icon{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-size:23px;margin-bottom:27px}
+    .icon.pink{background:#fde8f2;color:#b20d70}.icon.orange{background:#fff0e5;color:#d75a32}.icon.purple{background:#f1e9ff;color:#8650bf}
+    h3{font:700 20px/1.3 Manrope,sans-serif;letter-spacing:-.035em;margin:0 0 11px}.benefit p,.step p,.faq p{font-size:14px;color:var(--muted);line-height:1.8;margin:0}
     .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
-    .step,.choice,.faq{background:linear-gradient(145deg,rgba(25,25,30,.92),rgba(16,16,19,.96));border:1px solid var(--line);border-radius:14px;padding:23px;transition:transform .22s,border-color .22s}
-    .step:hover,.choice:hover{transform:translateY(-4px);border-color:rgba(239,57,68,.4)}
-    .num{color:var(--red2);font-size:11px;font-weight:800;letter-spacing:.14em}
-    h3{font:700 17px Manrope,sans-serif;margin:12px 0 9px}
-    .step p,.choice p,.faq p{color:var(--muted);font-size:13px;line-height:1.75;margin:0}
-    .section-note{margin-top:22px;color:#92929b;font-size:12px}
-    .choices{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-    .choice{padding:30px}
-    .choice h3{font-size:21px}
-    .choice .btn{margin-top:23px}
-    .choice-label{display:inline-block;padding:6px 9px;border-radius:6px;background:rgba(239,57,68,.1);color:#ff858c;font-size:10px;font-weight:800;letter-spacing:.1em}
-    .faq-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-    .faq{padding:21px 23px}
-    .faq strong{display:block;font:700 14px Manrope,sans-serif;margin-bottom:7px}
-    .closing{padding:85px 0;text-align:center;background:radial-gradient(ellipse at 50% 100%,rgba(239,57,68,.13),transparent 65%)}
-    .closing h2{max-width:600px;margin:13px auto}
-    .closing p{color:var(--muted);margin:0 auto 25px;max-width:510px;font-size:14px;line-height:1.8}
-    footer{border-top:1px solid var(--line);padding:24px 0;color:#85858e;font-size:12px}
-    footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-    @media(max-width:850px){.hero{grid-template-columns:1fr;gap:5px;padding:75px 0 55px}.hero-visual{min-height:330px}.steps{grid-template-columns:repeat(2,1fr)}}
-    @media(max-width:600px){.wrap{width:min(var(--max),calc(100% - 34px))}header{height:68px}.nav-links a:not(.nav-cta){display:none}.brand{font-size:14px}.hero{padding:66px 0 50px;min-height:0}h1{font-size:clamp(42px,12vw,57px)}.lead{font-size:15px}.hero-visual{min-height:300px}.orbit{width:275px;height:275px}.visual-card{width:280px;padding:22px}.content-section{padding:65px 0!important}.steps,.choices,.faq-list{grid-template-columns:1fr}.step{padding:21px}.choice{padding:24px}.closing{padding:68px 0}}
+    .step{padding:23px 20px}.num{font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--pink)}
+    .step h3{font-size:17px;margin:13px 0 8px}
+    .highlight{margin:82px 0;padding:48px;border-radius:30px;border:1px solid #ead9ef;background:linear-gradient(130deg,#fce9f3 0%,#f4eaff 55%,#fceee8 100%)}
+    .highlight .kicker{color:#a22b79}.highlight h2{max-width:640px}.highlight p{color:#77717f;max-width:690px;font-size:15px;line-height:1.85}
+    .checks{display:grid;gap:13px;margin-top:24px}.check{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:600}.check b{color:var(--pink);font-size:18px}
+    .faq-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}.faq{padding:23px 25px}.faq strong{display:block;font:700 15px Manrope;margin-bottom:8px}
+    .closing{padding:30px 0 88px}.closing-card{text-align:center;padding:55px 30px}.closing-card h2{margin:12px auto;max-width:620px}.closing-card p{color:var(--muted);max-width:560px;margin:0 auto 25px;line-height:1.8}
+    .closing-card .btn{background:var(--pink);min-width:min(100%,340px)}.closing-card .btn:hover{background:#8e0758}
+    footer{border-top:1px solid var(--line);padding:24px 0;color:#888891;font-size:12px}footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+    @media(max-width:800px){.hero{padding:68px 0 65px}.benefits{grid-template-columns:1fr}.benefit{min-height:0}.steps{grid-template-columns:repeat(2,1fr)}.hero-art{min-height:280px}.highlight{padding:36px 28px}}
+    @media(max-width:560px){.wrap{width:calc(100% - 34px)}header{height:68px}.brand{font-size:15px}.nav-links a:not(.nav-cta){display:none}.nav-cta{font-size:12px;padding:10px 14px}.hero{padding:61px 0 58px}h1{font-size:clamp(40px,11vw,55px)}.lead{font-size:15px}.hero-art{min-height:240px;margin-top:42px;border-radius:24px}.showcase{padding:20px;width:82%}.showcase h3{font-size:22px}.content-section{padding:65px 0!important}.steps,.faq-list{grid-template-columns:1fr}.step{padding:23px}.highlight{margin:64px 0;padding:30px 23px;border-radius:24px}.closing{padding:10px 0 65px}.closing-card{padding:40px 22px;border-radius:24px}.closing-card h2{font-size:32px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
   </style>
 </head>
 <body>
-  <header>
-    <div class="wrap nav">
-      <a class="brand" href="#">JPR <span>CONTAS DARK</span></a>
-      <nav class="nav-links" aria-label="Navegação principal">
-        <a href="#como-funciona">Como funciona</a>
-        <a href="#vantagens">Por que anunciar</a>
-        <a href="#duvidas">Dúvidas</a>
-        <a class="nav-cta" href="https://ig.me/m/jpr.contasdark" target="_blank" rel="noopener">Falar no Direct ↗</a>
-      </nav>
-    </div>
-  </header>
+  <header><div class="wrap nav">
+    <a class="brand" href="#">JPR <span>CONTAS DARK</span></a>
+    <nav class="nav-links" aria-label="Navegação principal">
+      <a href="#como-funciona">Como funciona</a><a href="#vantagens">Vantagens</a><a href="#duvidas">Dúvidas</a>
+      <a class="nav-cta" href="https://ig.me/m/jpr.contasdark" target="_blank" rel="noopener">Falar no Direct ↗</a>
+    </nav>
+  </div></header>
   <main>
     <div class="wrap">
       <section class="hero">
-        <div>
-          <div class="eyebrow"><span class="dot"></span> SERVIÇO DE DIVULGAÇÃO E INTERMEDIAÇÃO</div>
-          <h1>Quer vender sua conta do Instagram? <em>Anuncie com a gente.</em></h1>
-          <p class="lead">Divulgamos sua conta e fazemos a intermediação com pessoas interessadas em comprar. Atendemos contas com 1.000 seguidores ou mais.</p>
-          <div class="actions">
-            <a class="btn" href="https://ig.me/m/jpr.contasdark" target="_blank" rel="noopener">QUERO ANUNCIAR MINHA CONTA <span>↗</span></a>
-            <a class="text-link" href="#como-funciona">Entenda como funciona ↓</a>
+        <div class="eyebrow"><span class="dot"></span> DIVULGAÇÃO E INTERMEDIAÇÃO DE CONTAS</div>
+        <h1>Sua conta do Instagram pode chegar ao <span class="gradient">próximo dono.</span></h1>
+        <p class="lead">Anunciamos sua conta e fazemos a ponte com pessoas interessadas em comprar. Um processo simples, com as etapas da negociação bem definidas.</p>
+        <a class="btn" href="https://ig.me/m/jpr.contasdark" target="_blank" rel="noopener">◎ &nbsp; QUERO ANUNCIAR MINHA CONTA ↗</a>
+        <p class="hint">Atendemos contas com 1.000 seguidores ou mais.</p>
+        <div class="hero-art" aria-label="Apresentação visual da JPR Contas Dark">
+          <div class="showcase">
+            <div class="showcase-top"><span>JPR / CONTAS DARK</span><span>ANÚNCIO DE CONTAS</span></div>
+            <div class="showcase-mark">J</div>
+            <h3>Sua conta.<br>Uma nova oportunidade.</h3>
+            <p>Divulgação e acompanhamento da negociação em um só lugar.</p>
+            <div class="showcase-bottom"><span>1K+ SEGUIDORES</span><span>ATENDIMENTO PELO DIRECT</span></div>
           </div>
-          <div class="note">Você fala diretamente com a gente pelo Instagram.</div>
         </div>
-        <div class="hero-visual" aria-hidden="true">
-          <div class="orbit"></div>
-          <div class="visual-card">
-            <div class="visual-top"><span>JPR • SEU ANÚNCIO</span><span>● ATENDIMENTO</span></div>
-            <div class="visual-icon">↗</div>
-            <h3>Sua conta em divulgação.</h3>
-            <p>Ajudamos você a apresentar sua conta a possíveis compradores.</p>
-            <div class="visual-line"><span></span></div>
-            <div class="visual-line"><span style="width:48%"></span></div>
-            <div class="visual-footer"><span>ANÚNCIO DE CONTAS</span><span>1K+ SEGUIDORES</span></div>
-          </div>
+      </section>
+      <section class="content-section" id="vantagens">
+        <div class="section-head"><div class="kicker">Por que anunciar com a JPR?</div><h2>Mais clareza em cada etapa.</h2><p class="sub">Você apresenta sua conta. Nós ajudamos a divulgar e acompanhamos o contato com possíveis compradores.</p></div>
+        <div class="benefits">
+          <article class="benefit"><div class="icon pink">✧</div><h3>Divulgação da sua conta</h3><p>Organizamos as informações e apresentamos sua conta para pessoas que possam ter interesse.</p></article>
+          <article class="benefit"><div class="icon orange">↗</div><h3>Intermediação</h3><p>Fazemos a ponte entre você e o interessado para facilitar a comunicação durante a negociação.</p></article>
+          <article class="benefit"><div class="icon purple">◇</div><h3>Etapas bem definidas</h3><p>O comprador entra no grupo após a confirmação do pagamento. A entrega do acesso acontece nessa etapa.</p></article>
         </div>
       </section>
       <section class="content-section" id="como-funciona">
-        <div class="section-head">
-          <div class="kicker">Passo a passo</div>
-          <h2>Uma negociação simples, do início ao fim.</h2>
-          <p class="sub">Você envia os dados da conta. Nós cuidamos da divulgação e acompanhamos a negociação.</p>
-        </div>
+        <div class="section-head"><div class="kicker">Como funciona</div><h2>Do anúncio à entrega da conta.</h2><p class="sub">Veja como acontece o processo de intermediação.</p></div>
         <div class="steps">
-          <article class="step"><div class="num">01 / DIVULGAÇÃO</div><h3>Anunciamos sua conta</h3><p>Você chama no Direct e envia as informações da conta para anunciar.</p></article>
-          <article class="step"><div class="num">02 / INTERESSE</div><h3>Encontramos um comprador</h3><p>Quando surgir alguém interessado, fazemos a ponte entre você e o possível comprador.</p></article>
-          <article class="step"><div class="num">03 / CONFIRMAÇÃO</div><h3>Confirmamos o pagamento</h3><p>Após o pagamento ser confirmado, criamos um grupo com você e o comprador.</p></article>
-          <article class="step"><div class="num">04 / ENTREGA</div><h3>Acesso à conta</h3><p>Com o pagamento confirmado, você entrega os dados de acesso diretamente ao comprador.</p></article>
+          <article class="step"><div class="num">01 / ANÚNCIO</div><h3>Você chama a JPR</h3><p>Envie pelo Direct as informações da conta que deseja anunciar.</p></article>
+          <article class="step"><div class="num">02 / INTERESSE</div><h3>Divulgamos a conta</h3><p>Quando alguém demonstrar interesse, fazemos o contato inicial.</p></article>
+          <article class="step"><div class="num">03 / PAGAMENTO</div><h3>Confirmamos o pagamento</h3><p>Após a confirmação, criamos um grupo com você e o comprador.</p></article>
+          <article class="step"><div class="num">04 / ENTREGA</div><h3>Você passa o acesso</h3><p>Com o pagamento confirmado, você entrega os dados diretamente ao comprador.</p></article>
         </div>
-        <p class="section-note">A venda não é garantida e depende do interesse de possíveis compradores.</p>
+        <p class="hint">A divulgação não garante a venda. A negociação depende de encontrar um comprador interessado.</p>
       </section>
-      <section class="content-section" id="vantagens">
-        <div class="section-head">
-          <div class="kicker">Seu anúncio com a JPR</div>
-          <h2>Você cuida da conta. A gente cuida da divulgação.</h2>
-          <p class="sub">Nosso serviço é ajudar você a apresentar sua conta a possíveis compradores e acompanhar as etapas da negociação.</p>
-        </div>
-        <div class="choices">
-          <article class="choice"><span class="choice-label">DIVULGAÇÃO</span><h3>Mais visibilidade para sua oferta</h3><p>Organizamos as informações da sua conta e divulgamos para encontrar pessoas interessadas.</p></article>
-          <article class="choice"><span class="choice-label">INTERMEDIAÇÃO</span><h3>Acompanhamento da negociação</h3><p>Fazemos a ponte entre você e o interessado. O grupo com o comprador é criado após a confirmação do pagamento.</p></article>
+      <section class="highlight">
+        <div class="kicker">Negociação com etapas claras</div>
+        <h2>O acesso só é compartilhado depois da confirmação do pagamento.</h2>
+        <p>O comprador não é colocado no grupo antes dessa confirmação. Assim, cada pessoa sabe em que momento participa da negociação.</p>
+        <div class="checks">
+          <div class="check"><b>✓</b> Primeiro, divulgamos sua conta.</div>
+          <div class="check"><b>✓</b> Depois, buscamos interessados.</div>
+          <div class="check"><b>✓</b> Confirmado o pagamento, o comprador entra no grupo.</div>
+          <div class="check"><b>✓</b> O dono da conta realiza a entrega do acesso.</div>
         </div>
       </section>
       <section class="content-section" id="duvidas">
-        <div class="section-head"><div class="kicker">Antes de começar</div><h2>Dúvidas frequentes</h2><p class="sub">As informações principais para você negociar com clareza.</p></div>
+        <div class="section-head"><div class="kicker">Ficou com dúvidas?</div><h2>O que você precisa saber.</h2></div>
         <div class="faq-list">
-          <div class="faq"><strong>Qual é o mínimo de seguidores?</strong><p>Trabalhamos com contas a partir de 1.000 seguidores.</p></div>
-          <div class="faq"><strong>Como faço para anunciar minha conta?</strong><p>Chame a gente pelo Direct e envie as informações da sua conta para anunciar.</p></div>
-          <div class="faq"><strong>Quando o acesso é entregue?</strong><p>Você só passa os dados de acesso depois que o pagamento for confirmado.</p></div>
-          <div class="faq"><strong>A venda é garantida?</strong><p>Não. A negociação depende do interesse de possíveis compradores.</p></div>
+          <div class="faq"><strong>Quais contas posso anunciar?</strong><p>Trabalhamos com contas do Instagram a partir de 1.000 seguidores.</p></div>
+          <div class="faq"><strong>Como começo?</strong><p>Chame a JPR pelo Direct e envie as informações da conta que deseja anunciar.</p></div>
+          <div class="faq"><strong>Quando o comprador entra no grupo?</strong><p>Somente depois que o pagamento for confirmado.</p></div>
+          <div class="faq"><strong>A venda é garantida?</strong><p>Não. A venda depende do interesse de possíveis compradores.</p></div>
         </div>
       </section>
     </div>
-    <section class="closing">
-      <div class="wrap">
-        <div class="kicker">JPR CONTAS DARK</div>
-        <h2>Pronto para anunciar sua conta?</h2>
-        <p>Chame no Direct, envie as informações da sua conta e vamos conversar sobre o anúncio.</p>
-        <a class="btn" href="https://ig.me/m/jpr.contasdark" target="_blank" rel="noopener">FALAR NO DIRECT ↗</a>
-      </div>
-    </section>
+    <section class="closing"><div class="wrap"><div class="closing-card">
+      <div class="kicker">JPR CONTAS DARK</div><h2>Pronto para anunciar sua conta?</h2>
+      <p>Envie uma mensagem pelo Instagram e conte um pouco sobre a conta que deseja vender.</p>
+      <a class="btn" href="https://ig.me/m/jpr.contasdark" target="_blank" rel="noopener">◎ &nbsp; CHAMAR NO DIRECT ↗</a>
+    </div></div></section>
   </main>
   <footer><div class="wrap"><span>© 2026 JPR Contas Dark</span><span>@jpr.contasdark</span></div></footer>
 </body>
